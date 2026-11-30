@@ -59,7 +59,7 @@ These are rough single-unit prices from AliExpress or Amazon, in US dollars.
 | 10| 330 ohm resistor (LED data line), optional | 1 | $0.05 | Protects the LED’s data pin. |
 | | Total | | about $17 | |
 ## Why I made it
-before Nudge, I worked on a lot of software and hardware projects, and that meant sitting at my laptop for very long hours. I ended up with bad posture. I for lower back pain while thinking and coding, and I also had bad posture when I was standing.
+Before Nudge, I worked on a lot of software and hardware projects, and that meant sitting at my laptop for very long hours. I ended up with bad posture. I for lower back pain while thinking and coding, and I also had bad posture when I was standing.
 I looked for a solution. I found two kinds. Wearables were too expensive, and they were uncomfortable to wear for long hours. Apps had too many false alarms, and they were easy to ignore, because it was only a notification on the screen. They were also annoying.
 The idea came when I saw people making cute desk robots and desk buddies. I thought, what if a desk buddy could watch your posture and also can be an AI assistant that does work for you? I wanted Nudge to feel like a buddy. It should be happy for you, sad for you, and angry when you do something bad.
 # How I build this
