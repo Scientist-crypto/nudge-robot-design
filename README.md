@@ -58,3 +58,58 @@ These are rough single-unit prices from AliExpress or Amazon, in US dollars.
 | 9| M2 screws, 6 to 8 mm | 4 to 6 | $1 | For the mount and the base. |
 | 10| 330 ohm resistor (LED data line), optional | 1 | $0.05 | Protects the LED’s data pin. |
 | | Total | | about $17 | |
+## Why I made it
+before Nudge, I worked on a lot of software and hardware projects, and that meant sitting at my laptop for very long hours. I ended up with bad posture. I for lower back pain while thinking and coding, and I also had bad posture when I was standing.
+I looked for a solution. I found two kinds. Wearables were too expensive, and they were uncomfortable to wear for long hours. Apps had too many false alarms, and they were easy to ignore, because it was only a notification on the screen. They were also annoying.
+The idea came when I saw people making cute desk robots and desk buddies. I thought, what if a desk buddy could watch your posture and also can be an AI assistant that does work for you? I wanted Nudge to feel like a buddy. It should be happy for you, sad for you, and angry when you do something bad.
+# How I build this
+I am a solo founder, and I build Nudge with help from Claude. I have co-founders, but they do not have the hardware, software and debugging skills for this, so I had to do everything myself. I work with Clause on the code, some of the CAD and the PCB layouts. I built, soldered, tested and debugged the hardware myself.
+I did not make Claude do everything. I could do it without Claude, but it would take much longer, and doing everything by hand is a poor use of time when the technology exists.
+I coded for hours with Claude, and I debugged a lot. The code crashed many times and I kept going. After two or three months, the first introduction code ran perfectly. Then I added features, then the look of the dashboard, then the look of the enclosure and the hardware.
+The hardware was very tough, because I had no friend to help me and I did it alone. I went through many enclosure versions over many months. Some were too cute, some were too soft, and some were very hard to make. I 3D printed them, added heat inserts, wired everything, bought many ESP32 boards and tested for months.
+The last big failure was that the dashboard was not working with the robot. I solved it, but it cost me many ESP32 boards. The USB chip kept burning out because of an ungrounded soldering pad, and my soldering iron was shorting the chip. After many trials, the first posture robot worked flawlessly.
+## Current progress
+| Area | Status |
+| —- | —- |
+| Posture detection | Working |
+| Robot face on the screen | Working |
+| LED and touch sensor | Working |
+| Basic robot firmware | Working |
+| Nudge voice assistant | Working in the laptop app | 
+| Dashboard | Working |
+| Stage 1 prototype wiring | Working |
+| Enclosure | In progress, bezel not done |
+| Custom PCB | In progress |
+The big Python app and the dashboard are in a private repository. This repository holds the hardware side of Nudge.
+## Roadmap
+- Finish the enclosure, including the bezel.
+- Finish the custom PCB with the ESP32-C3 chip soldered on, to replace the stage 1 carrier board.
+- Use a bigger 2.0 inch screen on the final product.
+- Add the “thinking moment” check-ins, where Nudge checks in gently instead of telling you off.
+- Add keyboard and mouse activity signals, so Nudge can pick a good moment to speak up.
+- Plan breaks around meetings.
+- Make versions for kids, the gym and yoga.
+## Files
+| What | Where |
+| —- | —- |
+| Enclosure files | ‘enclosure/‘ |
+| PCB files | ‘pcb/‘ |
+| Basic robot firmware | ‘firmware/‘ |
+| Documents | ‘docs/‘ |
+| Pictures | ‘docs/images/‘ |
+| Bill of materials | In this README, and ‘bom.csv’ when it is ready |
+### Repository layout
+‘’’text
+nudge-robot-desgn/
+ README.md
+ LICENSE
+ docs/
+  images/
+enclosure/
+  step/
+  stl/ 
+pcb/ 
+firmware/
+‘’’
+## License
+MIT. See the LICENSE file. Copyright 2026 Vaishnav Naryal (Gyroid Robotics).
