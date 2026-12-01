@@ -100,7 +100,7 @@ The big Python app and the dashboard are in a private repository. This repositor
 | Bill of materials | In this README, and ‘bom.csv’ when it is ready |
 ### Repository layout
 ‘’’text
-nudge-robot-desgn/
+nudge-robot-design/
  README.md
  LICENSE
  docs/
