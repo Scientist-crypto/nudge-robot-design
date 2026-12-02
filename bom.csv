@@ -1,0 +1,34 @@
+Part,Quantity,Link
+"Nudge B1 core PCB, 43 x 50 mm, 2 layer",1,TODO
+ESP32-C3-MINI-1-H4X module,1,TODO
+"TLV1117LV33 regulator, SOT-223",1,TODO
+"USBLC6-2SC6, SOT-23-6",1,TODO
+"SN74AHCT1G125 buffer, SOT-23-5",1,TODO
+"MMBT3904 transistor, SOT-23",1,TODO
+"1N4148W diode, SOD-123",1,TODO
+"1 A resettable fuse, 1206",1,TODO
+"USB-C receptacle, HRO TYPE-C-31-M-12",1,TODO
+"JST PH 8 pin vertical SMD, B8B-PH-SM4-TB",1,TODO
+"JST PH 4 pin vertical SMD, B4B-PH-SM4-TB",2,TODO
+"JST PH 2 pin vertical SMD, B2B-PH-SM4-TB",1,TODO
+"Tactile button, XKB TS-1187A",2,TODO
+5.1k resistor 0603,2,TODO
+10k resistor 0603,6,TODO
+22R resistor 0603,2,TODO
+33R resistor 0603,2,TODO
+330R resistor 0603,1,TODO
+470R resistor 0603,2,TODO
+22R resistor 1206,1,TODO
+100nF capacitor 0603,4,TODO
+1uF capacitor 0603,1,TODO
+10uF capacitor 0805,3,TODO
+22uF capacitor 0805,1,TODO
+"2.0 inch ST7789V colour screen, 240x320, 8 pin",1,TODO
+WS2812B 5050 RGB LED,1,TODO
+TTP223 capacitive touch sensor,1,TODO
+3 V coin vibration motor,1,TODO
+USB-C data cable,1,TODO
+PLA filament,about 90 g,TODO
+Translucent or white PLA or PETG,about 12 g,TODO
+JST PH cables and jumper wires,about 14,TODO
+"M2 screws, 6 to 8 mm",4 to 6,TODO
