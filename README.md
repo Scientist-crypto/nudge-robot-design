@@ -43,27 +43,27 @@ The wake word and speech-to-text run on your laptop, so your voice doesn’t get
 
 ## Hardware
 ### Bill of materials
-I have not filled in the prices yet, so that column is blank. In the link column, "LCSC" is the exact part I used and "LCSC search" is a search for the part, because any of the makers on that page will work. Rows with no link are things you buy wherever you like, or the board itself, which you order from my gerbers.
+I have not filled in the prices or the buying links yet, so those two columns are blank.
 
 The board is the Nudge B1 core. It is a custom 2 layer PCB, 43 x 50 mm, ordered from JLCPCB. Parts 2 to 17 are soldered onto it. Parts 18 to 21 sit outside the board and plug in.
 
 ### On the board
 
 |# | Part | Qty | Price | Link | Notes |
-|---|---|---|---|---|---|
+|---|---|---|---| |---|
 | 1| Nudge B1 core PCB, 43 x 50 mm, 2 layer | 1 | | | The custom board. Ordered from JLCPCB. Gerbers in `pcb/`. |
-| 2| ESP32-C3-MINI-1-H4X module | 1 | | [LCSC](https://www.lcsc.com/product-detail/C41349510.html) | The brain. Soldered straight onto the board, not a carrier. LCSC C41349510. |
-| 3| TLV1117LV33 regulator, SOT-223 | 1 | | [LCSC search](https://www.lcsc.com/search?q=TLV1117LV33) | Makes 3.3 V from the USB 5 V. |
-| 4| USBLC6-2SC6, SOT-23-6 | 1 | | [LCSC search](https://www.lcsc.com/search?q=USBLC6-2SC6) | ESD protection on the USB lines. |
-| 5| SN74AHCT1G125 buffer, SOT-23-5 | 1 | | [LCSC](https://www.lcsc.com/product-detail/C7484.html) | Shifts the LED data line from 3.3 V to 5 V. LCSC C7484. |
-| 6| MMBT3904 transistor, SOT-23 | 1 | | [LCSC search](https://www.lcsc.com/search?q=MMBT3904) | Switches the vibration motor. |
-| 7| 1N4148W diode, SOD-123 | 1 | | [LCSC search](https://www.lcsc.com/search?q=1N4148W) | Flyback diode across the motor. |
+| 2| ESP32-C3-MINI-1-H4X module | 1 | | | The brain. Soldered straight onto the board, not a carrier. LCSC C41349510. |
+| 3| TLV1117LV33 regulator, SOT-223 | 1 | | | Makes 3.3 V from the USB 5 V. |
+| 4| USBLC6-2SC6, SOT-23-6 | 1 | | | ESD protection on the USB lines. |
+| 5| SN74AHCT1G125 buffer, SOT-23-5 | 1 | | | Shifts the LED data line from 3.3 V to 5 V. LCSC C7484. |
+| 6| MMBT3904 transistor, SOT-23 | 1 | | | Switches the vibration motor. |
+| 7| 1N4148W diode, SOD-123 | 1 | | | Flyback diode across the motor. |
 | 8| 1 A resettable fuse, 1206 | 1 | | | On the incoming USB 5 V. |
-| 9| USB-C receptacle, HRO TYPE-C-31-M-12 | 1 | | [LCSC search](https://www.lcsc.com/search?q=TYPE-C-31-M-12) | Power and serial over one cable. |
-| 10| JST PH 8 pin vertical SMD, B8B-PH-SM4-TB | 1 | | [LCSC](https://www.lcsc.com/product-detail/C495548.html) | Screen cable. LCSC C495548. |
-| 11| JST PH 4 pin vertical SMD, B4B-PH-SM4-TB | 2 | | [LCSC](https://www.lcsc.com/product-detail/C160354.html) | One for the LED, one for the touch sensor. LCSC C160354. |
-| 12| JST PH 2 pin vertical SMD, B2B-PH-SM4-TB | 1 | | [LCSC](https://www.lcsc.com/product-detail/C160352.html) | Vibration motor. LCSC C160352. |
-| 13| Tactile button, XKB TS-1187A | 2 | | [LCSC search](https://www.lcsc.com/search?q=TS-1187A) | RESET and BOOT. |
+| 9| USB-C receptacle, HRO TYPE-C-31-M-12 | 1 | | | Power and serial over one cable. |
+| 10| JST PH 8 pin vertical SMD, B8B-PH-SM4-TB | 1 | | | Screen cable. LCSC C495548. |
+| 11| JST PH 4 pin vertical SMD, B4B-PH-SM4-TB | 2 | | | One for the LED, one for the touch sensor. LCSC C160354. |
+| 12| JST PH 2 pin vertical SMD, B2B-PH-SM4-TB | 1 | | | Vibration motor. LCSC C160352. |
+| 13| Tactile button, XKB TS-1187A | 2 | | | RESET and BOOT. |
 | 14| 0603 resistors | 15 | | | 2 x 5.1k, 6 x 10k, 2 x 22R, 2 x 33R, 1 x 330R, 2 x 470R. |
 | 15| 22R resistor, 1206 | 1 | | | In series with the motor. |
 | 16| 0603 capacitors | 5 | | | 4 x 100nF, 1 x 1uF. |
@@ -72,10 +72,10 @@ The board is the Nudge B1 core. It is a custom 2 layer PCB, 43 x 50 mm, ordered 
 ### Off the board
 
 |# | Part | Qty | Price | Link | Notes |
-|---|---|---|---|---|---|
+|---|---|---|---| |---|
 | 18| 2.0 inch ST7789V colour screen, 240x320, 8 pin | 1 | | | The face. Plugs into the 8 pin connector. |
-| 19| WS2812B 5050 RGB LED | 1 | | [LCSC search](https://www.lcsc.com/search?q=WS2812B) | Lights the top panel. Sits in the head on a 4 pin cable. |
-| 20| TTP223 capacitive touch sensor | 1 | | [LCSC search](https://www.lcsc.com/search?q=TTP223) | In the head on a 4 pin cable. Feels a touch through 1 to 2 mm of plastic. |
+| 19| WS2812B 5050 RGB LED | 1 | | | Lights the top panel. Sits in the head on a 4 pin cable. |
+| 20| TTP223 capacitive touch sensor | 1 | | | In the head on a 4 pin cable. Feels a touch through 1 to 2 mm of plastic. |
 | 21| 3 V coin vibration motor | 1 | | | On the 2 pin cable. |
 | 22| USB-C data cable | 1 | | | Careful, some cheap cables only charge. |
 | 23| PLA filament (shell, bezel, base, mount) | about 90 g | | | Any opaque colour works. |
