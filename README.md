@@ -73,7 +73,7 @@ The board is the Nudge B1 core. It is a custom 2 layer PCB, 43 x 50 mm, ordered 
 | 24| Translucent or white PLA or PETG (top panel) | about 12 g |$17.99 |https://www.ebay.com/itm/800611113682?itmmeta=01M8W84PN03XVV721F2AJC9D78&hash=itemba68241ad2:g:rZIAAeSwOmpqIPr7&itmprp=enc%3AAQALAAAAwIdkaaggAE19TSc1mmmEqjli2sCK83K1IFCiGmzns%2B1JWh58a9IJQmLoK5tiXuQIc1oMBlpBc85Sg7fXyd4obVWK2YQv5fm6oO0r%2FEdf7%2F2a4WB99kWFy7BlvGSYRgnXjW0BzlHTnJ3JZ6e4s%2BTbOoUhzGaifnu5KFswYd9izuhQtvygnZqfJqA4KESF0zvEpK9vSCUvhm%2FuKZ3E%2Fr0QYxe6ayCjdypjMrbEADGgB4brwKVtTRw2XllHh4D1NtnPzg%3D%3D%7Ctkp%3ABk9SR-LqkojHaA&var=657529743248 | Lets the LED glow through. |
 | 25| JST PH cables and jumper wires | about 14 |$7.30 |https://www.mouser.com/en/c/wire-cable/cable-assemblies/rectangular-cable-assemblies/?m=JST&series=Jumper%20Wires%2C%20Pre-Crimped%20Leads | For the screen, LED, touch sensor and motor. |
 | 26| M2 screws, 6 to 8 mm | 4 to 6 |$0.23 |https://onlyscrews.in/products/m2-x-6mm-phillips-round-head-laptop-screw?srsltid=AY6E962_-f6ckkKw-HCCVk8yzDvwkgD5spHtpCxGwAYwSeBL47nSJudq | For the mount and the base. |
-| | Total | | | | |
+| | Total |$162.23 | | | |
 
 There is a machine readable copy in `bom.csv`.
 
