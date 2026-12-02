@@ -48,7 +48,7 @@ The board is the Nudge B1 core. It is a custom 2 layer PCB, 43 x 50 mm, ordered 
 |# | Part | Qty | Price | Link | Notes |
 |---|---|---|---|---|---|
 | 1| Nudge B1 core PCB, 43 x 50 mm, 2 layer | 1 |$70|https://jlcpcb.com| The custom board. Ordered from JLCPCB. Gerbers in `pcb/`. |
-| 2| ESP32-C3-MINI-1-H4X module | 1 | | | The brain. Soldered straight onto the board, not a carrier. LCSC C41349510. |
+| 2| ESP32-C3-MINI-1-H4X module | 1 |$3.14 |https://jlcpcb.com | The brain. Soldered straight onto the board, not a carrier. LCSC C41349510. |
 | 3| TLV1117LV33 regulator, SOT-223 | 1 | | | Makes 3.3 V from the USB 5 V. |
 | 4| USBLC6-2SC6, SOT-23-6 | 1 | | | ESD protection on the USB lines. |
 | 5| SN74AHCT1G125 buffer, SOT-23-5 | 1 | | | Shifts the LED data line from 3.3 V to 5 V. LCSC C7484. |
