@@ -43,14 +43,10 @@ The wake word and speech-to-text run on your laptop, so your voice doesn’t get
 
 ## Hardware
 ### Bill of materials
-I have not filled in the prices or the buying links yet, so those two columns are blank.
-
-The board is the Nudge B1 core. It is a custom 2 layer PCB, 43 x 50 mm, ordered from JLCPCB. Parts 2 to 17 are soldered onto it. Parts 18 to 21 sit outside the board and plug in.
-
-### On the board
+The board is the Nudge B1 core. It is a custom 2 layer PCB, 43 x 50 mm, ordered from JLCPCB. Parts 2 to 17 are soldered onto it, and parts 18 to 26 plug into it or go around it. I have not filled in the prices or the buying links yet, so those two columns are blank.
 
 |# | Part | Qty | Price | Link | Notes |
-|---|---|---|---| |---|
+|---|---|---|---|---|---|
 | 1| Nudge B1 core PCB, 43 x 50 mm, 2 layer | 1 | | | The custom board. Ordered from JLCPCB. Gerbers in `pcb/`. |
 | 2| ESP32-C3-MINI-1-H4X module | 1 | | | The brain. Soldered straight onto the board, not a carrier. LCSC C41349510. |
 | 3| TLV1117LV33 regulator, SOT-223 | 1 | | | Makes 3.3 V from the USB 5 V. |
@@ -68,11 +64,6 @@ The board is the Nudge B1 core. It is a custom 2 layer PCB, 43 x 50 mm, ordered 
 | 15| 22R resistor, 1206 | 1 | | | In series with the motor. |
 | 16| 0603 capacitors | 5 | | | 4 x 100nF, 1 x 1uF. |
 | 17| 0805 capacitors | 4 | | | 3 x 10uF, 1 x 22uF. |
-
-### Off the board
-
-|# | Part | Qty | Price | Link | Notes |
-|---|---|---|---| |---|
 | 18| 2.0 inch ST7789V colour screen, 240x320, 8 pin | 1 | | | The face. Plugs into the 8 pin connector. |
 | 19| WS2812B 5050 RGB LED | 1 | | | Lights the top panel. Sits in the head on a 4 pin cable. |
 | 20| TTP223 capacitive touch sensor | 1 | | | In the head on a 4 pin cable. Feels a touch through 1 to 2 mm of plastic. |
