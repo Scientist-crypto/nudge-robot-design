@@ -55,13 +55,13 @@ The board is the Nudge B1 core. It is a custom 2 layer PCB, 43 x 50 mm, ordered 
 | 6| MMBT3904 transistor, SOT-23 | 1 |$0.14 |https://www.digikey.com/en/products/detail/onsemi/MMBT3904/458868 | Switches the vibration motor. |
 | 7| 1N4148W diode, SOD-123 | 1 |$0.12 |https://www.digikey.com/en/products/detail/diotec-semiconductor/1N4148W/18833653?__cf_chl_rt_tk=3RQU6G19JXNFLAS1kPaj_sxKCqh5ESWE.PC8JTg0Ppo-1796239184-1.0.1.1-ZkCZ10XSDASLglhfZf8zxzpArFepasOSBlMHOSCq8yo | Flyback diode across the motor. |
 | 8| 1 A resettable fuse, 1206 | 1 |$2.26| https://www.digikey.com/en/products/detail/littelfuse-inc/1206L200SLYR/3593827?__cf_chl_tk=3EOjGzfM4pPVOJtrm_8s5k93uGJRUkVN_BHBYlqy8Hc-1796239608-1.0.1.1-D_V2iAMNPvdMe84U3xYRFNyqei1xlo22BuVJdVgcA7c | On the incoming USB 5 V. |
-| 9| USB-C receptacle, HRO TYPE-C-31-M-12 | 1 | | | Power and serial over one cable. |
-| 10| JST PH 8 pin vertical SMD, B8B-PH-SM4-TB | 1 | | | Screen cable. LCSC C495548. |
-| 11| JST PH 4 pin vertical SMD, B4B-PH-SM4-TB | 2 | | | One for the LED, one for the touch sensor. LCSC C160354. |
-| 12| JST PH 2 pin vertical SMD, B2B-PH-SM4-TB | 1 | | | Vibration motor. LCSC C160352. |
-| 13| Tactile button, XKB TS-1187A | 2 | | | RESET and BOOT. |
-| 14| 0603 resistors | 15 | | | 2 x 5.1k, 6 x 10k, 2 x 22R, 2 x 33R, 1 x 330R, 2 x 470R. |
-| 15| 22R resistor, 1206 | 1 | | | In series with the motor. |
+| 9| USB-C receptacle, HRO TYPE-C-31-M-12 | 1 |$0.19 | https://jlcpcb.com/partdetail/Korean_HropartsElec-TYPE_C_31_M12/C165948| Power and serial over one cable. |
+| 10| JST PH 8 pin vertical SMD, B8B-PH-SM4-TB | 1 | $0.88|https://www.digikey.in/en/products/detail/jst-sales-america-inc/B8B-PH-SM4-TB/926647?__cf_chl_rt_tk=_1sNg_n2_w7p5XTWyCRkQWlb2SFpFjBXqUVuEW_alZo-1796242125-1.0.1.1-aZWRCiCxwxeKUB8vtYvf7VdSITmBXc8N9W4ncBsLWiU | Screen cable. LCSC C495548. |
+| 11| JST PH 4 pin vertical SMD, B4B-PH-SM4-TB | 2 |$0.66 |https://www.digikey.in/en/products/detail/jst-sales-america-inc/B4B-PH-SM4-TB/926643 | One for the LED, one for the touch sensor. LCSC C160354. |
+| 12| JST PH 2 pin vertical SMD, B2B-PH-SM4-TB | 1 |$0.47 |https://www.digikey.in/en/products/detail/jst-sales-america-inc/B2B-PH-SM4-TB/926641 | Vibration motor. LCSC C160352. |
+| 13| Tactile button, XKB TS-1187A | 2 |$0.04 |https://jlcpcb.com/partdetail/TS-1187A-C-D-B/C318888 | RESET and BOOT. |
+| 14| 0603 resistors | 15 |$0.02 |https://robu.in/product/0603waf182jt5e-royal-ohm-100mw-thick-film-resistors-75v-%25c2%25b11-%25c2%25b1200ppm-%25e2%2584%2583-18-2%25cf%2589-0603-chip-resistor-surface-mount-rohs/ | 2 x 5.1k, 6 x 10k, 2 x 22R, 2 x 33R, 1 x 330R, 2 x 470R. |
+| 15| 22R resistor, 1206 | 1 |$0.13 | https://www.mouser.com/en/c/passive-components/resistors/smd-resistors-chip-resistors/current-sense-resistors/?case%20code%20-%20in=1206&resistance=22%20Ohms| In series with the motor. |
 | 16| 0603 capacitors | 5 | | | 4 x 100nF, 1 x 1uF. |
 | 17| 0805 capacitors | 4 | | | 3 x 10uF, 1 x 22uF. |
 | 18| 2.0 inch ST7789V colour screen, 240x320, 8 pin | 1 | | | The face. Plugs into the 8 pin connector. |
