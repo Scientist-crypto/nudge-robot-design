@@ -52,9 +52,9 @@ The board is the Nudge B1 core. It is a custom 2 layer PCB, 43 x 50 mm, ordered 
 | 3| TLV1117LV33 regulator, SOT-223 | 1 |$0.39| https://www.ti.com/product/de-de/TLV1117LV/part-details/TLV1117LV33DCYR| Makes 3.3 V from the USB 5 V. |
 | 4| USBLC6-2SC6, SOT-23-6 | 1 |$0.15 |https://jlcpcb.com/partdetail/Stmicroelectronics-USBLC62SC6/C7519| ESD protection on the USB lines. |
 | 5| SN74AHCT1G125 buffer, SOT-23-5 | 1 |$0.13 | https://www.ti.com/lit/ds/symlink/sn74ahct1g125.pdf?ts=1796235994423&ref_url=https%253A%252F%252Fwww.google.com%252F| Shifts the LED data line from 3.3 V to 5 V. LCSC C7484. |
-| 6| MMBT3904 transistor, SOT-23 | 1 | | | Switches the vibration motor. |
-| 7| 1N4148W diode, SOD-123 | 1 | | | Flyback diode across the motor. |
-| 8| 1 A resettable fuse, 1206 | 1 | | | On the incoming USB 5 V. |
+| 6| MMBT3904 transistor, SOT-23 | 1 |$0.14 |https://www.digikey.com/en/products/detail/onsemi/MMBT3904/458868 | Switches the vibration motor. |
+| 7| 1N4148W diode, SOD-123 | 1 |$0.12 |https://www.digikey.com/en/products/detail/diotec-semiconductor/1N4148W/18833653?__cf_chl_rt_tk=3RQU6G19JXNFLAS1kPaj_sxKCqh5ESWE.PC8JTg0Ppo-1796239184-1.0.1.1-ZkCZ10XSDASLglhfZf8zxzpArFepasOSBlMHOSCq8yo | Flyback diode across the motor. |
+| 8| 1 A resettable fuse, 1206 | 1 |$2.26| https://www.digikey.com/en/products/detail/littelfuse-inc/1206L200SLYR/3593827?__cf_chl_tk=3EOjGzfM4pPVOJtrm_8s5k93uGJRUkVN_BHBYlqy8Hc-1796239608-1.0.1.1-D_V2iAMNPvdMe84U3xYRFNyqei1xlo22BuVJdVgcA7c | On the incoming USB 5 V. |
 | 9| USB-C receptacle, HRO TYPE-C-31-M-12 | 1 | | | Power and serial over one cable. |
 | 10| JST PH 8 pin vertical SMD, B8B-PH-SM4-TB | 1 | | | Screen cable. LCSC C495548. |
 | 11| JST PH 4 pin vertical SMD, B4B-PH-SM4-TB | 2 | | | One for the LED, one for the touch sensor. LCSC C160354. |
