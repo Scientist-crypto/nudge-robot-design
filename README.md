@@ -57,22 +57,22 @@ The board is the Nudge B1 core. It is a custom 2 layer PCB, 43 x 50 mm, ordered 
 | 8| 1 A resettable fuse, 1206 | 1 |$2.26| https://www.digikey.com/en/products/detail/littelfuse-inc/1206L200SLYR/3593827?__cf_chl_tk=3EOjGzfM4pPVOJtrm_8s5k93uGJRUkVN_BHBYlqy8Hc-1796239608-1.0.1.1-D_V2iAMNPvdMe84U3xYRFNyqei1xlo22BuVJdVgcA7c | On the incoming USB 5 V. |
 | 9| USB-C receptacle, HRO TYPE-C-31-M-12 | 1 |$0.19 | https://jlcpcb.com/partdetail/Korean_HropartsElec-TYPE_C_31_M12/C165948| Power and serial over one cable. |
 | 10| JST PH 8 pin vertical SMD, B8B-PH-SM4-TB | 1 | $0.88|https://www.digikey.in/en/products/detail/jst-sales-america-inc/B8B-PH-SM4-TB/926647?__cf_chl_rt_tk=_1sNg_n2_w7p5XTWyCRkQWlb2SFpFjBXqUVuEW_alZo-1796242125-1.0.1.1-aZWRCiCxwxeKUB8vtYvf7VdSITmBXc8N9W4ncBsLWiU | Screen cable. LCSC C495548. |
-| 11| JST PH 4 pin vertical SMD, B4B-PH-SM4-TB | 2 |$0.66 |https://www.digikey.in/en/products/detail/jst-sales-america-inc/B4B-PH-SM4-TB/926643 | One for the LED, one for the touch sensor. LCSC C160354. |
+| 11| JST PH 4 pin vertical SMD, B4B-PH-SM4-TB | 2 |$1.32|https://www.digikey.in/en/products/detail/jst-sales-america-inc/B4B-PH-SM4-TB/926643 | One for the LED, one for the touch sensor. LCSC C160354. |
 | 12| JST PH 2 pin vertical SMD, B2B-PH-SM4-TB | 1 |$0.47 |https://www.digikey.in/en/products/detail/jst-sales-america-inc/B2B-PH-SM4-TB/926641 | Vibration motor. LCSC C160352. |
-| 13| Tactile button, XKB TS-1187A | 2 |$0.04 |https://jlcpcb.com/partdetail/TS-1187A-C-D-B/C318888 | RESET and BOOT. |
-| 14| 0603 resistors | 15 |$0.02 |https://robu.in/product/0603waf182jt5e-royal-ohm-100mw-thick-film-resistors-75v-%25c2%25b11-%25c2%25b1200ppm-%25e2%2584%2583-18-2%25cf%2589-0603-chip-resistor-surface-mount-rohs/ | 2 x 5.1k, 6 x 10k, 2 x 22R, 2 x 33R, 1 x 330R, 2 x 470R. |
+| 13| Tactile button, XKB TS-1187A | 2 |$0.08 | https://jlcpcb.com/partdetail/TS-1187A-C-D-B/C318888 | RESET and BOOT. |
+| 14| 0603 resistors | 15 |$0.30|https://robu.in/product/0603waf182jt5e-royal-ohm-100mw-thick-film-resistors-75v-%25c2%25b11-%25c2%25b1200ppm-%25e2%2584%2583-18-2%25cf%2589-0603-chip-resistor-surface-mount-rohs/ | 2 x 5.1k, 6 x 10k, 2 x 22R, 2 x 33R, 1 x 330R, 2 x 470R. |
 | 15| 22R resistor, 1206 | 1 |$0.13 | https://www.mouser.com/en/c/passive-components/resistors/smd-resistors-chip-resistors/current-sense-resistors/?case%20code%20-%20in=1206&resistance=22%20Ohms| In series with the motor. |
-| 16| 0603 capacitors | 5 | | | 4 x 100nF, 1 x 1uF. |
-| 17| 0805 capacitors | 4 | | | 3 x 10uF, 1 x 22uF. |
-| 18| 2.0 inch ST7789V colour screen, 240x320, 8 pin | 1 | | | The face. Plugs into the 8 pin connector. |
-| 19| WS2812B 5050 RGB LED | 1 | | | Lights the top panel. Sits in the head on a 4 pin cable. |
-| 20| TTP223 capacitive touch sensor | 1 | | | In the head on a 4 pin cable. Feels a touch through 1 to 2 mm of plastic. |
-| 21| 3 V coin vibration motor | 1 | | | On the 2 pin cable. |
-| 22| USB-C data cable | 1 | | | Careful, some cheap cables only charge. |
-| 23| PLA filament (shell, bezel, base, mount) | about 90 g | | | Any opaque colour works. |
-| 24| Translucent or white PLA or PETG (top panel) | about 12 g | | | Lets the LED glow through. |
-| 25| JST PH cables and jumper wires | about 14 | | | For the screen, LED, touch sensor and motor. |
-| 26| M2 screws, 6 to 8 mm | 4 to 6 | | | For the mount and the base. |
+| 16| 0603 capacitors | 5 |$8.5 |https://www.minikits.com.au/Ceramic-0603 | 4 x 100nF, 1 x 1uF. |
+| 17| 0805 capacitors | 4 |$9.60|https://www.mouser.com/en/c/passive-components/capacitors/ceramic-capacitors/mlccs-multilayer-ceramic-capacitors/?capacitance=1%20uF&case%20code%20-%20in=0805 | 3 x 10uF, 1 x 22uF. |
+| 18| 2.0 inch ST7789V colour screen, 240x320, 8 pin | 1 |$4.36 |https://www.buydisplay.com/2-inch-240x320-ips-tft-lcd-display-with-connector-fpc?srsltid=AY6E963rj9yHn7gXrM7u5qitVg-v_hz3Qfi584-FK1_NxmpaQIWAFOXB | The face. Plugs into the 8 pin connector. |
+| 19| WS2812B 5050 RGB LED | 1 |$12.50|https://www.ledlightinghut.com/ws2812-rgb-led.html | Lights the top panel. Sits in the head on a 4 pin cable. |
+| 20| TTP223 capacitive touch sensor | 1 |$3.50 |https://www.ebay.com/itm/377536950628 | In the head on a 4 pin cable. Feels a touch through 1 to 2 mm of plastic. |
+| 21| 3 V coin vibration motor | 1 |$0.24 |https://kitsguru.com/products/1027-10mm-diameter-2-7mm-width-flat-button-coin-type-micro-vibrator-motor-3v?srsltid=AY6E961Q8HNwb0HTDRI3N7WXl9ekAqfrCZbcRRvvQAGIyw6yM4g-Leca | On the 2 pin cable. |
+| 22| USB-C data cable | 1 |$1.32|https://www.digikey.com/en/products/filter/usb-cables/455 | Careful, some cheap cables only charge. |
+| 23| PLA filament (shell, bezel, base, mount) | about 90 g |$16.99|https://www.walmart.com/ip/Befenybay-3D-Printer-Filament-Holder-Universal-Adjustable-26-126mm-Filament-Mount-Rack-Bracket-PLA-ABS-Nylon-Wood-TPU-Other-3D-Printing-Material/1645412236| Any opaque colour works. |
+| 24| Translucent or white PLA or PETG (top panel) | about 12 g |$17.99 |https://www.ebay.com/itm/800611113682?itmmeta=01M8W84PN03XVV721F2AJC9D78&hash=itemba68241ad2:g:rZIAAeSwOmpqIPr7&itmprp=enc%3AAQALAAAAwIdkaaggAE19TSc1mmmEqjli2sCK83K1IFCiGmzns%2B1JWh58a9IJQmLoK5tiXuQIc1oMBlpBc85Sg7fXyd4obVWK2YQv5fm6oO0r%2FEdf7%2F2a4WB99kWFy7BlvGSYRgnXjW0BzlHTnJ3JZ6e4s%2BTbOoUhzGaifnu5KFswYd9izuhQtvygnZqfJqA4KESF0zvEpK9vSCUvhm%2FuKZ3E%2Fr0QYxe6ayCjdypjMrbEADGgB4brwKVtTRw2XllHh4D1NtnPzg%3D%3D%7Ctkp%3ABk9SR-LqkojHaA&var=657529743248 | Lets the LED glow through. |
+| 25| JST PH cables and jumper wires | about 14 |$7.30 |https://www.mouser.com/en/c/wire-cable/cable-assemblies/rectangular-cable-assemblies/?m=JST&series=Jumper%20Wires%2C%20Pre-Crimped%20Leads | For the screen, LED, touch sensor and motor. |
+| 26| M2 screws, 6 to 8 mm | 4 to 6 |$0.23 |https://onlyscrews.in/products/m2-x-6mm-phillips-round-head-laptop-screw?srsltid=AY6E962_-f6ckkKw-HCCVk8yzDvwkgD5spHtpCxGwAYwSeBL47nSJudq | For the mount and the base. |
 | | Total | | | | |
 
 There is a machine readable copy in `bom.csv`.
