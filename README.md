@@ -43,46 +43,46 @@ The wake word and speech-to-text run on your laptop, so your voice doesn’t get
 
 ## Hardware
 ### Bill of materials
-These are rough single-unit prices. I have not filled in the final prices yet, so the price column is a TODO.
+These are rough single-unit parts lists. I have not filled in the prices or the buying links yet, so those two columns are blank.
 
 The board is the Nudge B1 core. It is a custom 2 layer PCB, 43 x 50 mm, ordered from JLCPCB. Parts 2 to 17 are soldered onto it. Parts 18 to 21 sit outside the board and plug in.
 
 ### On the board
 
-|# | Part | Qty | Price | Notes |
-|---|---|---|---|---|
-| 1| Nudge B1 core PCB, 43 x 50 mm, 2 layer | 1 | TODO | The custom board. Ordered from JLCPCB. Gerbers in `pcb/`. |
-| 2| ESP32-C3-MINI-1-H4X module | 1 | TODO | The brain. Soldered straight onto the board, not a carrier. LCSC C41349510. |
-| 3| TLV1117LV33 regulator, SOT-223 | 1 | TODO | Makes 3.3 V from the USB 5 V. |
-| 4| USBLC6-2SC6, SOT-23-6 | 1 | TODO | ESD protection on the USB lines. |
-| 5| SN74AHCT1G125 buffer, SOT-23-5 | 1 | TODO | Shifts the LED data line from 3.3 V to 5 V. LCSC C7484. |
-| 6| MMBT3904 transistor, SOT-23 | 1 | TODO | Switches the vibration motor. |
-| 7| 1N4148W diode, SOD-123 | 1 | TODO | Flyback diode across the motor. |
-| 8| 1 A resettable fuse, 1206 | 1 | TODO | On the incoming USB 5 V. |
-| 9| USB-C receptacle, HRO TYPE-C-31-M-12 | 1 | TODO | Power and serial over one cable. |
-| 10| JST PH 8 pin vertical SMD, B8B-PH-SM4-TB | 1 | TODO | Screen cable. LCSC C495548. |
-| 11| JST PH 4 pin vertical SMD, B4B-PH-SM4-TB | 2 | TODO | One for the LED, one for the touch sensor. LCSC C160354. |
-| 12| JST PH 2 pin vertical SMD, B2B-PH-SM4-TB | 1 | TODO | Vibration motor. LCSC C160352. |
-| 13| Tactile button, XKB TS-1187A | 2 | TODO | RESET and BOOT. |
-| 14| 0603 resistors | 15 | TODO | 2 x 5.1k, 6 x 10k, 2 x 22R, 2 x 33R, 1 x 330R, 2 x 470R. |
-| 15| 22R resistor, 1206 | 1 | TODO | In series with the motor. |
-| 16| 0603 capacitors | 5 | TODO | 4 x 100nF, 1 x 1uF. |
-| 17| 0805 capacitors | 4 | TODO | 3 x 10uF, 1 x 22uF. |
+|# | Part | Qty | Price | Link | Notes |
+|---|---|---|---|---|---|
+| 1| Nudge B1 core PCB, 43 x 50 mm, 2 layer | 1 | | | The custom board. Ordered from JLCPCB. Gerbers in `pcb/`. |
+| 2| ESP32-C3-MINI-1-H4X module | 1 | | | The brain. Soldered straight onto the board, not a carrier. LCSC C41349510. |
+| 3| TLV1117LV33 regulator, SOT-223 | 1 | | | Makes 3.3 V from the USB 5 V. |
+| 4| USBLC6-2SC6, SOT-23-6 | 1 | | | ESD protection on the USB lines. |
+| 5| SN74AHCT1G125 buffer, SOT-23-5 | 1 | | | Shifts the LED data line from 3.3 V to 5 V. LCSC C7484. |
+| 6| MMBT3904 transistor, SOT-23 | 1 | | | Switches the vibration motor. |
+| 7| 1N4148W diode, SOD-123 | 1 | | | Flyback diode across the motor. |
+| 8| 1 A resettable fuse, 1206 | 1 | | | On the incoming USB 5 V. |
+| 9| USB-C receptacle, HRO TYPE-C-31-M-12 | 1 | | | Power and serial over one cable. |
+| 10| JST PH 8 pin vertical SMD, B8B-PH-SM4-TB | 1 | | | Screen cable. LCSC C495548. |
+| 11| JST PH 4 pin vertical SMD, B4B-PH-SM4-TB | 2 | | | One for the LED, one for the touch sensor. LCSC C160354. |
+| 12| JST PH 2 pin vertical SMD, B2B-PH-SM4-TB | 1 | | | Vibration motor. LCSC C160352. |
+| 13| Tactile button, XKB TS-1187A | 2 | | | RESET and BOOT. |
+| 14| 0603 resistors | 15 | | | 2 x 5.1k, 6 x 10k, 2 x 22R, 2 x 33R, 1 x 330R, 2 x 470R. |
+| 15| 22R resistor, 1206 | 1 | | | In series with the motor. |
+| 16| 0603 capacitors | 5 | | | 4 x 100nF, 1 x 1uF. |
+| 17| 0805 capacitors | 4 | | | 3 x 10uF, 1 x 22uF. |
 
 ### Off the board
 
-|# | Part | Qty | Price | Notes |
-|---|---|---|---|---|
-| 18| 2.0 inch ST7789V colour screen, 240x320, 8 pin | 1 | TODO | The face. Plugs into the 8 pin connector. |
-| 19| WS2812B 5050 RGB LED | 1 | TODO | Lights the top panel. Sits in the head on a 4 pin cable. |
-| 20| TTP223 capacitive touch sensor | 1 | TODO | In the head on a 4 pin cable. Feels a touch through 1 to 2 mm of plastic. Tontek C80757. |
-| 21| 3 V coin vibration motor | 1 | TODO | On the 2 pin cable. |
-| 22| USB-C data cable | 1 | TODO | Careful, some cheap cables only charge. |
-| 23| PLA filament (shell, bezel, base, mount) | about 90 g | TODO | Any opaque colour works. |
-| 24| Translucent or white PLA or PETG (top panel) | about 12 g | TODO | Lets the LED glow through. |
-| 25| JST PH cables and jumper wires | about 14 | TODO | For the screen, LED, touch sensor and motor. |
-| 26| M2 screws, 6 to 8 mm | 4 to 6 | TODO | For the mount and the base. |
-| | Total | | TODO | |
+|# | Part | Qty | Price | Link | Notes |
+|---|---|---|---|---|---|
+| 18| 2.0 inch ST7789V colour screen, 240x320, 8 pin | 1 | | | The face. Plugs into the 8 pin connector. |
+| 19| WS2812B 5050 RGB LED | 1 | | | Lights the top panel. Sits in the head on a 4 pin cable. |
+| 20| TTP223 capacitive touch sensor | 1 | | | In the head on a 4 pin cable. Feels a touch through 1 to 2 mm of plastic. Tontek C80757. |
+| 21| 3 V coin vibration motor | 1 | | | On the 2 pin cable. |
+| 22| USB-C data cable | 1 | | | Careful, some cheap cables only charge. |
+| 23| PLA filament (shell, bezel, base, mount) | about 90 g | | | Any opaque colour works. |
+| 24| Translucent or white PLA or PETG (top panel) | about 12 g | | | Lets the LED glow through. |
+| 25| JST PH cables and jumper wires | about 14 | | | For the screen, LED, touch sensor and motor. |
+| 26| M2 screws, 6 to 8 mm | 4 to 6 | | | For the mount and the base. |
+| | Total | | | | |
 
 There is a machine readable copy in `bom.csv`.
 
