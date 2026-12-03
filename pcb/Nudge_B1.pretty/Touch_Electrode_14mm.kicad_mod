@@ -1,0 +1,8 @@
+(footprint "Touch_Electrode_14mm" (version 20241229) (generator "nudge") (generator_version "10.0") (layer "F.Cu")
+(descr "14 mm touch electrode on B.Cu (flat side facing the top panel), covered by solder mask")
+(property "Reference" "REF**" (at 0 -9.6 0) (layer "F.SilkS") (uuid "c4836167-66d6-4a38-9892-ba1c0b7efd14") (effects (font (size 1 1) (thickness 0.15))))
+(property "Value" "Touch_Electrode_14mm" (at 0 9.6 0) (layer "F.Fab") (uuid "3d55b985-ec13-4926-ab3b-a3c9208ebb99") (effects (font (size 1 1) (thickness 0.15))))
+(attr smd exclude_from_pos_files exclude_from_bom)
+(pad "1" smd circle (at 0 0) (size 14 14) (layers "B.Cu") (uuid "6e3c01e2-7445-485b-88e3-0f60998fd043"))
+(fp_circle (center 0 0) (end 7.5 0) (stroke (width 0.15) (type solid)) (fill no) (layer "B.SilkS") (uuid "d2c2a959-c7bd-42ff-931f-734e8f10dee1"))
+)
