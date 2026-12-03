@@ -42,6 +42,24 @@ The way I think about it: your laptop is the brain and the robot is the body. Th
 The wake word and speech-to-text run on your laptop, so your voice doesn’t get uploaded. Only the text of what you asked goes to a language model, along with a bit of context like the time and today’s posture summary. It can use tools like timers, reminders, your calendar and web search. Anything risky needs you to say “yes” first. It talks back through your laptop speakers.
 
 ## Hardware
+### The board
+This is the Nudge B1 core, my custom 2 layer PCB. The 3D views come straight from the KiCad project in `pcb/`.
+
+<p align="center">
+  <img src="docs/images/pcb-3d-top.png" alt="Nudge B1 core PCB, 3D render, top" width="48%">
+  <img src="docs/images/pcb-3d-bottom.png" alt="Nudge B1 core PCB, 3D render, bottom" width="48%">
+</p>
+
+The copper layout and the schematic:
+
+<p align="center">
+  <img src="docs/images/pcb-layout.png" alt="Nudge B1 core PCB layout" width="40%">
+</p>
+
+![Nudge B1 core schematic](docs/images/schematic.png)
+
+The JST connector 3D models are not in this repo because JST's license does not allow redistributing them. The board files and gerbers are complete without them.
+
 ### Bill of materials
 The board is the Nudge B1 core. It is a custom 2 layer PCB, 43 x 50 mm, ordered from JLCPCB. Parts 2 to 17 are soldered onto it, and parts 18 to 26 plug into it or go around it. I have not filled in the prices or the buying links yet, so those two columns are blank.
 
