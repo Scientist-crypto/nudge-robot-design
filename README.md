@@ -50,14 +50,6 @@ This is the Nudge B1 core, my custom 2 layer PCB. The 3D views come straight fro
   <img src="docs/images/pcb-3d-bottom.png" alt="Nudge B1 core PCB, 3D render, bottom" width="48%">
 </p>
 
-The copper layout and the schematic:
-
-<p align="center">
-  <img src="docs/images/pcb-layout.png" alt="Nudge B1 core PCB layout" width="40%">
-</p>
-
-![Nudge B1 core schematic](docs/images/schematic.png)
-
 The JST connector 3D models are not in this repo because JST's license does not allow redistributing them. The board files and gerbers are complete without them.
 
 ### Bill of materials
